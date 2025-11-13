@@ -1,0 +1,44 @@
+<?php
+
+namespace App\Filament\Resources\Faqs\Schemas;
+
+use Filament\Forms\Components\RichEditor;
+use Filament\Forms\Components\Select;
+use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\Toggle;
+use Filament\Schemas\Schema;
+
+class FaqForm
+{
+    public static function configure(Schema $schema): Schema
+    {
+        return $schema
+            ->components([
+                Select::make('faq_category_id')
+                    ->label('Categoría')
+                    ->relationship('category', 'name')
+                    ->searchable()
+                    ->preload()
+                    ->required(),
+
+                TextInput::make('question')
+                    ->label('Pregunta')
+                    ->required()
+                    ->maxLength(500),
+
+                RichEditor::make('answer')
+                    ->label('Respuesta')
+                    ->required()
+                    ->columnSpanFull(),
+
+                TextInput::make('sort_order')
+                    ->label('Orden')
+                    ->numeric()
+                    ->default(0),
+
+                Toggle::make('is_active')
+                    ->label('Activa')
+                    ->default(true),
+            ]);
+    }
+}
