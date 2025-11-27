@@ -4,9 +4,8 @@
 
 @section('content')
     {{-- HERO / SLIDER --}}
-    <x-slider :items="$sliderItems" />
-
-    {{-- A partir de aquí iran las secciones de la onepage --}}
+    <x-slider />
+    <x-us/>
     <section id="about" class="py-16 bg-[#fffaf7]">
         <div class="max-w-5xl mx-auto px-4">
             <h2 class="text-3xl md:text-4xl font-semibold text-[color:var(--color-cafe)] mb-4">

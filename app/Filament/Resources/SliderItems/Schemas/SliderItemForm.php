@@ -16,9 +16,13 @@ class SliderItemForm
                 FileUpload::make('image_path')
                     ->label('Imagen')
                     ->image()
+                    ->imageEditor()
+                    ->disk('public')         // 👈 aquí lo cambiamos
                     ->directory('slider')
+                    ->visibility('public')
                     ->required()
                     ->columnSpanFull(),
+
 
                 TextInput::make('title')
                     ->label('Título')

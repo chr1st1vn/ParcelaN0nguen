@@ -26,6 +26,7 @@ class FaqResource extends Resource
     protected static ?string $model = Faq::class;
 
     protected static string|BackedEnum|null $navigationIcon = 'heroicon-o-question-mark-circle';
+    
 
     public static function form(Schema $schema): Schema
     {
