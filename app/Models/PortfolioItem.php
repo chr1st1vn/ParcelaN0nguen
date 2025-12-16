@@ -4,6 +4,7 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Str;
 
 class PortfolioItem extends Model
 {
@@ -21,7 +22,14 @@ class PortfolioItem extends Model
         'is_featured',
         'is_active',
     ];
-
+    protected static function booted()
+    {
+        static::saving(function (PortfolioItem $item) {
+            if (blank($item->slug)) {
+                $item->slug = Str::slug($item->title);
+            }
+        });
+    }
     public function category()
     {
         return $this->belongsTo(PortfolioCategory::class, 'portfolio_category_id');

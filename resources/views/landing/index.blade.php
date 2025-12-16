@@ -5,7 +5,11 @@
 @section('content')
     {{-- HERO / SLIDER --}}
     <x-slider />
-    <x-us/>
+    <x-us />
+    <x-services-section />
+    <livewire:testimonials-section />
+    <x-faq-section />
+    <x-portfolio-section />
     <section id="about" class="py-16 bg-[#fffaf7]">
         <div class="max-w-5xl mx-auto px-4">
             <h2 class="text-3xl md:text-4xl font-semibold text-[color:var(--color-cafe)] mb-4">

@@ -10,7 +10,7 @@
 
     start() {
         if (this.total < 2 || this.interval) return;
-        this.interval = setInterval(() => this.next(), 3000); // tiempo entre fotos
+        this.interval = setInterval(() => this.next(), 2000); // tiempo entre fotos
     },
 
     stop() {

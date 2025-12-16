@@ -1,9 +1,9 @@
 <header x-data="{ open: false, scrolled: false }" x-init="window.addEventListener('scroll', () => scrolled = window.scrollY > 10)"
     class="fixed inset-x-0 top-0 z-50 transition-all duration-300 border-b"
-    :class="scrolled
-        ?
-        'bg-white/95 shadow-sm border-slate-200/60 backdrop-blur-sm' :
-        'bg-[var(--color-marfil)]/90 border-transparent backdrop-blur-sm'">
+        :class="scrolled
+            ?
+            'bg-white/80 shadow-sm border-slate-200/60 backdrop-blur-sm' :
+            'bg-[rgba(255,252,205,0.4)] border-transparent backdrop-blur-sm'">
 
     <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
 
@@ -12,10 +12,10 @@
             <img src="{{ asset('images/logo-parcela.png') }}" alt="Parcela Nonguen" class="h-10 w-auto">
 
             <div class="leading-tight">
-                <span class="font-semibold text-[var(--color-cafe)] text-base tracking-wide">
+                <span class="font-semibold text-(var(--color-cafe) text-base tracking-wide">
                     Parcela Nonguen
                 </span>
-                <span class="text-xs text-[var(--color-verde)] uppercase tracking-widest">
+                <span class="text-xs text-(var(--color-verde) uppercase tracking-widest">
                     Eventos & Recreación
                 </span>
             </div>
